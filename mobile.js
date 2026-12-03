@@ -1710,6 +1710,7 @@
     '高德路线规划失败，请检查网络': 'Amap route planning failed; check your network',
     '设备号': 'Device ID', '我到物品距离': 'Distance to item', '我的位置': 'My location', '地点': 'Place',
     '高德地图加载失败': 'Amap failed to load', '请检查网络或高德地图 Key 配置': 'Check your network or Amap key configuration',
+    '请检查网络、高德 Key 配置，或把当前域名加入高德控制台的域名白名单': 'Check your network and Amap key, or add this domain to the Amap console whitelist',
     '尚未配置高德地图 Key': 'Amap key is not configured', '高德地图脚本加载失败': 'Amap script failed to load',
     '本地导航路线': 'Local navigation', '正在规划真实路线…': 'Planning the real route…', '全程': 'Total', '约': 'about',
     '公里': ' km', '米': ' m', '分钟': ' min',
@@ -3762,7 +3763,7 @@
     el.setAttribute('data-amap-error', '1');
     var box = document.createElement('div');
     box.className = 'map-load-error';
-    box.innerHTML = '<b>' + tr('高德地图加载失败') + '</b><span>' + escapeHTML(tr(window.__AMAP_LOAD_ERROR__ || '请检查网络或高德地图 Key 配置')) + '</span>';
+    box.innerHTML = '<b>' + tr('高德地图加载失败') + '</b><span>' + escapeHTML(tr(window.__AMAP_LOAD_ERROR__ || '请检查网络、高德 Key 配置，或把当前域名加入高德控制台的域名白名单')) + '</span>';
     el.appendChild(box);
   }
   function addConfiguredAmapPlaces(holder) {
